@@ -1,6 +1,6 @@
 # 苏酥学法（susujuris.cn）
 
-> 法律、经济与法经济学的中文个人站：259 部现行有效司法解释、279 篇指导性案例（其中 6 篇不再参照）、100 条术语释义、7 篇法经济学文章、开放数据与浏览器端小工具。
+> 法律、经济与法经济学的中文个人站：347 条司法解释（现行有效 297 / 已被修改 50）、279 篇最高人民法院指导性案例（其中 6 篇不再参照）、261 篇最高检指导性案例、285 条术语释义、7 篇法经济学文章，以及开放数据与浏览器端小工具。数据版本 v2026.12（2026-11-09）。
 
 ## 身份
 
@@ -11,16 +11,26 @@
 ## 主要页面
 
 - [首页](https://susujuris.cn/)
-- [司法解释索引（现行有效 259 篇）](https://susujuris.cn/shifashi.html)
-- [指导性案例索引（现行 273 篇）](https://susujuris.cn/cases.html)
+- [司法文件（五卷宗入口）](https://susujuris.cn/documents.html)
+- [司法解释索引（347 条：现行有效 297 / 已被修改 50）](https://susujuris.cn/shifashi.html)
+- [指导性案例索引（展示 273 篇，6 篇不再参照）](https://susujuris.cn/cases.html)
+- [最高检指导性案例（261 篇 / 63 批）](https://susujuris.cn/jcases.html)
+- [法答网精选答问（39 批 / 173 问）](https://susujuris.cn/fdw.html)
 - [废止与不再参照（6 篇案例 + 29 条司法解释旧版）](https://susujuris.cn/sfjs-amended.html)
 - [数据与下载（口径、版本、CSV/JSON）](https://susujuris.cn/data.html)
 - [开放数据仓库（全文 Markdown）](https://github.com/susuxuefa/law-data)
-- [概念库（100 条：法学 / 经济学 / 法经济学）](https://susujuris.cn/articles.html)
-- [司法文件](https://susujuris.cn/documents.html)
+- [概念库（285 条：法学 169 / 经济学 51 / 法经济学 23 / 心理学 21 / 逻辑学 21）](https://susujuris.cn/concepts.html)
+- [文章（7 篇）](https://susujuris.cn/articles.html)
+- [资源库（108 个网站，分 8 类）](https://susujuris.cn/index.html#resources)
 - [工具盒](https://susujuris.cn/tool/)
 - [关于与留言](https://susujuris.cn/messages.html)
 
+## 站点规模
+
+- 页面总数 1059，纯静态 HTML，无框架、无第三方追踪；sitemap 1058 条。
+- 司法解释元数据：https://susujuris.cn/data/shifashi.json （347 条，含 status / organ）
+- 指导性案例元数据：https://susujuris.cn/data/guiding-cases.json （279 条）
+
 ## 使用许可
 
-正文与释义采用 CC BY 4.0：可引用、可再发布，请署名并链接回 https://susujuris.cn 。
+正文与释义采用 CC BY 4.0：可引用、可再发布，请署名并链接回 https://susujuris.cn 。司法解释与案例正文为国家机关官方文件，依《著作权法》第五条不受著作权保护。
