@@ -101,7 +101,7 @@
 - 正文是官方文件，不受著作权保护；整理成果按 [CC BY 4.0](https://github.com/susuxuefa/law-data/blob/main/LICENSE) 开放，署名是请求，不是限制。
 
 ```
-苏酥. 中国司法解释与指导性案例数据（v2026.12）[DB/OL]. 苏酥学法, 2026-12-06.
+苏酥. 中国司法解释与指导性案例数据（v2026.12）[DB/OL]. 苏酥学法, 2026-11-09.
 https://susujuris.cn/data.html.
 ```
 
