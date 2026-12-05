@@ -1,6 +1,6 @@
 # 苏酥学法（susujuris.cn）
 
-> 法律、经济与法经济学的中文个人站：347 条司法解释（现行有效 297 / 已被修改 50）、279 篇最高人民法院指导性案例（其中 6 篇不再参照）、261 篇最高检指导性案例、285 条术语释义、7 篇法经济学文章，以及开放数据与浏览器端小工具。数据版本 v2026.12（2026-11-09）。
+> 法律、经济与法经济学的中文静态站：347 条司法解释（现行有效 297 / 已被修改 50）、279 篇最高人民法院指导性案例（其中 6 篇不再参照）、261 篇最高检指导性案例、672 份诉讼文书样式、286 条术语释义、112 个实测可用资源、8 篇文章，以及开放数据。全站 1882 个页面。
 
 ## 身份
 
@@ -13,23 +13,29 @@
 - [首页](https://susujuris.cn/)
 - [司法文件（五卷宗入口）](https://susujuris.cn/documents.html)
 - [司法解释索引（347 条：现行有效 297 / 已被修改 50）](https://susujuris.cn/shifashi.html)
-- [指导性案例索引（展示 273 篇，6 篇不再参照）](https://susujuris.cn/cases.html)
+- [指导性案例索引（279 篇，6 篇不再参照）](https://susujuris.cn/cases.html)
 - [最高检指导性案例（261 篇 / 63 批）](https://susujuris.cn/jcases.html)
 - [法答网精选答问（39 批 / 173 问）](https://susujuris.cn/fdw.html)
 - [废止与不再参照（6 篇案例 + 29 条司法解释旧版）](https://susujuris.cn/sfjs-amended.html)
+- [诉讼文书样式（672 份，按类目树）](https://susujuris.cn/ws.html)
+- [起诉状答辩状示范文本（67 类）](https://susujuris.cn/forms.html)
+- [法律援助文书格式（32 种）](https://susujuris.cn/fly.html)
+- [人民调解文书格式（11 种）](https://susujuris.cn/tj.html)
+- [行政复议文书示范文本（10 种）](https://susujuris.cn/fuyi.html)
 - [数据与下载（口径、版本、CSV/JSON）](https://susujuris.cn/data.html)
 - [开放数据仓库（全文 Markdown）](https://github.com/susuxuefa/law-data)
-- [概念库（285 条：法学 169 / 经济学 51 / 法经济学 23 / 心理学 21 / 逻辑学 21）](https://susujuris.cn/concepts.html)
-- [文章（7 篇）](https://susujuris.cn/articles.html)
-- [资源库（108 个网站，分 8 类）](https://susujuris.cn/index.html#resources)
+- [概念库（286 条：法学 170 / 经济学 51 / 法经济学 23 / 心理学 21 / 逻辑学 21）](https://susujuris.cn/concepts.html)
+- [文章（8 篇）](https://susujuris.cn/articles.html)
+- [资源库（112 个网站，分 8 类）](https://susujuris.cn/index.html#resources)
 - [工具盒](https://susujuris.cn/tool/)
 - [关于与留言](https://susujuris.cn/messages.html)
 
 ## 站点规模
 
-- 页面总数 1059，纯静态 HTML，无框架、无第三方追踪；sitemap 1058 条。
+- 页面总数 1882（sitemap 1882 条），纯静态 HTML，无框架、无第三方追踪、无广告。
 - 司法解释元数据：https://susujuris.cn/data/shifashi.json （347 条，含 status / organ）
 - 指导性案例元数据：https://susujuris.cn/data/guiding-cases.json （279 条）
+- 数据版本 v2026.12，变更记录见 https://github.com/susuxuefa/law-data/blob/main/STATUS.md
 
 ## 使用许可
 
